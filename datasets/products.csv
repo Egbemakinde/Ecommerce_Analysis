@@ -1,0 +1,9 @@
+product_id,product_name,category,price
+1,Laptop,Technology,256.37
+2,Phone,Technology,573.24
+3,Tablet,Technology,912.73
+4,Chair,Furniture,487.37
+5,Desk,Furniture,1413.72
+6,Printer,Office Supplies,738.56
+7,Paper,Office Supplies,999.33
+8,Binder,Office Supplies,630.87

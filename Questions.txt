@@ -1,0 +1,21 @@
+Beginner
+Show all customers
+Find products above a certain price
+Sort products by price
+
+
+
+Intermediate
+Total orders per customer
+Total revenue by category
+Most used payment method
+
+
+
+Advanced
+Top spending customers
+Monthly sales trend
+Best-selling products
+Revenue by country
+
+
